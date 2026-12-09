@@ -1,0 +1,13 @@
+{
+  "archivo_datos": "datos/clientes.csv",
+  "capacidad": 100,
+  "tam_poblacion": 100,
+  "generaciones": 300,
+  "prob_cruce": 0.9,
+  "prob_mutacion": 0.2,
+  "k_torneo": 3,
+  "elitismo": 2,
+  "paro_estancamiento": 150,
+  "semilla": 42,
+  "busqueda_local": false
+}
