@@ -87,4 +87,4 @@ Eiben, A. E., & Smith, J. E. (2015). *Introduction to evolutionary computing* (2
 
 ## Integrantes
 
-Completar con los nombres del equipo.
+1.-Ramírez González Yunuem Desire 2.-Corro Hernández Damaris Yurai 3.-Cruz Martínez Libni Itai 4.-Martínez López Isaac Gael 5.- Reyes Reyes Guadalupe Arely
